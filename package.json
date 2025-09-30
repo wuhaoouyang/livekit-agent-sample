@@ -1,0 +1,29 @@
+{
+  "name": "sample-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx tsx src/agent.ts dev",
+    "start": "npx tsx src/agent.ts start",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@livekit/agents": "^0.7.5",
+    "@livekit/protocol": "^1.39.0",
+    "@livekit/rtc-node": "^0.13.16",
+    "console-stamp": "^3.1.2",
+    "dotenv-flow": "^4.1.0",
+    "livekit-server-sdk": "^2.13.0",
+    "nanoid": "^5.1.5",
+    "onnxruntime-node": "^1.22.0",
+    "openai": "^5.5.1",
+    "wav": "^1.0.2",
+    "ws": "^8.18.2"
+  }
+}
