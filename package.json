@@ -14,16 +14,30 @@
     "typescript": "^5.8.3"
   },
   "dependencies": {
+  "@elevenlabs/elevenlabs-js": "^2.2.0",
+    "@google-cloud/speech": "^7.1.0",
     "@livekit/agents": "^0.7.5",
+    "@livekit/agents-plugin-deepgram": "^0.5.6",
+    "@livekit/agents-plugin-elevenlabs": "^0.6.2",
+    "@livekit/agents-plugin-openai": "^0.8.2",
+    "@livekit/agents-plugin-silero": "^0.5.6",
     "@livekit/protocol": "^1.39.0",
     "@livekit/rtc-node": "^0.13.16",
+    "@types/wav": "^1.0.4",
+    "async-mutex": "^0.5.0",
+    "base64-js": "^1.5.1",
+    "centrifuge": "5.3.2",
     "console-stamp": "^3.1.2",
+    "dd-trace": "^5.53.0",
     "dotenv-flow": "^4.1.0",
-    "livekit-server-sdk": "^2.13.0",
+    "form-data": "^4.0.4",
+    "groq-sdk": "^0.23.0",
     "nanoid": "^5.1.5",
     "onnxruntime-node": "^1.22.0",
     "openai": "^5.5.1",
+    "patch-package": "^8.0.0",
     "wav": "^1.0.2",
-    "ws": "^8.18.2"
+    "ws": "^8.18.2",
+    "zod": "^3.25.49"
   }
 }
